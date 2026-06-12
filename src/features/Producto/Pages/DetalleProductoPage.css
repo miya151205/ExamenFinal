@@ -1,0 +1,112 @@
+.detalle-page {
+  display: grid;
+  grid-template-columns: 80px 1fr 350px;
+  gap: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.galeria {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.miniatura {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 4px;
+}
+
+.miniatura.activa {
+  border-color: #1565c0;
+}
+
+.imagen-principal img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.etiqueta {
+  font-size: 12px;
+  color: #777;
+}
+
+.categoria {
+  display: inline-block;
+  background-color: #e3f2fd;
+  color: #1565c0;
+  font-size: 12px;
+  padding: 2px 10px;
+  border-radius: 10px;
+  margin: 6px 0;
+}
+
+.precio {
+  font-size: 28px;
+  margin: 10px 0 0;
+}
+
+.envio {
+  color: #2e7d32;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.descripcion {
+  font-size: 13px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.btn-comprar,
+.btn-carrito {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.descripcion-footer {
+  grid-column: 1 / -1;  
+  grid-row: 2;         
+  width: 100%;
+  margin-top: 30px;     
+}
+
+
+.descripcion-footer p{
+  margin-bottom: 10%;
+  width: 100%;
+  max-width: 100%;
+  line-height: 1.6;
+}
+
+.btn-comprar {
+  background-color: #1565c0;
+  color: white;
+  border: none;
+}
+
+.btn-comprar:hover {
+  background-color: #0d47a1;
+}
+
+.btn-carrito {
+  background-color: white;
+  color: #1565c0;
+  border: 1px solid #1565c0;
+}
+
+.btn-carrito:hover {
+  background-color: #e3f2fd;
+}

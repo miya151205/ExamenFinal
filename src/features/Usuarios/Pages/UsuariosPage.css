@@ -1,0 +1,38 @@
+.titulo-pagina {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.usuarios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.usuario-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 12px;
+}
+
+.usuario-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.usuario-nombre {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.usuario-email {
+  font-size: 12px;
+  color: #777;
+  margin: 0;
+}
